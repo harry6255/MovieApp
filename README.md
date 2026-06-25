@@ -98,7 +98,7 @@ Shared Preferences is used to:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/harry6255/MovieApp.git
+git clone https://github.com/harry6255/MovieApp.gits
 ```
 
 2. Install dependencies
