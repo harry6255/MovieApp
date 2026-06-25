@@ -1,0 +1,6 @@
+// This tells Android Studio to look into the 'android' folder for the Gradle build
+include ':app'
+project(':app').projectDir = new File('android/app')
+
+// Load the Flutter Gradle plugin settings from the android directory
+apply from: "android/settings.gradle.kts"
